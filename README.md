@@ -7,11 +7,10 @@ Threat Hunting, and Detection Engineering.
 
 - Security Operations & Incident Response
 - SIEM & EDR/XDR Investigation
+- Cross-Platform Threat Hunting (SPL, KQL, CQL)
 - Threat Hunting & Security Analytics
 - Detection Rule Development & Validation
-- MITRE ATT&CK-Based Adversary Simulation
 - False Positive Analysis & Detection Tuning
-- SOC Automation
 
 ## Technical Skills
 
@@ -19,7 +18,7 @@ Threat Hunting, and Detection Engineering.
 |---|---|
 | SIEM | Splunk, Microsoft Sentinel, IBM QRadar |
 | EDR / XDR | Microsoft Defender, CrowdStrike, Trend Micro Vision One |
-| Query Languages | SPL, KQL |
+| Query Languages | SPL (Splunk), KQL (Microsoft), CQL (CrowdStrike) |
 | Detection Engineering | Sigma, YARA, MITRE ATT&CK |
 | Security Automation | PowerShell, Python, SOAR |
 | Lab Environment | Active Directory, Windows Server, Linux, VMware |
