@@ -47,6 +47,8 @@ Adversary Simulation → Telemetry Analysis → Threat Hunting
 - Certified Ethical Hacker (CEH)
 - Microsoft Certified: Security Operations Analyst Associate (SC-200)
 - CompTIA Security+
+- SC 900
+- AZ 900
 
 ## Currently Developing
 
