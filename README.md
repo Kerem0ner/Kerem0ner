@@ -1,4 +1,4 @@
-# SOC Analyst | Cybersecurity Professional
+# SOC Analyst | Cyber Security
 
 Focused on Security Operations, Incident Response,
 Threat Hunting, and Detection Engineering.
