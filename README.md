@@ -25,7 +25,7 @@ Threat Hunting, and Detection Engineering.
 
 ## Featured Project
 
-### [SOC Detection Lab](https://github.com/KeremOner/SOC-Detection-Lab)
+### [SOC Detection Lab](https://github.com/Kerem0ner/SOC-Detection-Lab)
 
 A hands-on cybersecurity lab focused on the complete
 detection engineering lifecycle.
@@ -40,7 +40,7 @@ Adversary Simulation → Telemetry Analysis → Threat Hunting
 | Domain Account and Group Discovery | T1087.002 / T1069.002 |
 | Password Spraying | T1110.003 |
 | Suspicious PowerShell Execution | T1059.001 |
-| Domain Group Modification | T1098.007 — In Progress |
+| Domain Group Modification | T1098.007 — Validated (historical replay) |
 
 ## Certifications
 
